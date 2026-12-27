@@ -1,0 +1,31 @@
+Fold-screened sensitivity completed. Threshold |Pearson r| > 0.7; fixed input feature priority.
+Selection is response-blind and repeated separately within each inner/outer training set.
+Same primary outer folds/buffers/observations as archived full model; RF500; training-only tuning.
+RF mtry candidates are {2,4,7}, capped at p separately for every inner/outer training fit; first tie retained.
+SVM C grid {.25,1,4,16}; gamma={.5,1,2}/p with p specific to each training fit.
+Comparisons are between complete tuned workflows; not isolated causal effects of one variable.
+9999 paired block-bootstrap replicates per year/model, conditional on fixed OOF predictions, no refitting.
+Gini importance is from exact verified fixed-call seven-predictor RF fits; not conditional importance.
+ year model                 workflow  TN FP FN  TP    N        OA     Kappa
+ 2005    RF    Full seven predictors 841 18 31 131 1021 0.9520078 0.8141947
+ 2005    RF Fold-screened predictors 829 30 31 131 1021 0.9402547 0.7756602
+ 2005   SVM    Full seven predictors 837 22 40 122 1021 0.9392752 0.7618166
+ 2005   SVM Fold-screened predictors 843 16 35 127 1021 0.9500490 0.8035598
+ 2009    RF    Full seven predictors 844 15 19 143 1021 0.9666993 0.8740092
+ 2009    RF Fold-screened predictors 838 21 20 142 1021 0.9598433 0.8499676
+ 2009   SVM    Full seven predictors 851  8 19 143 1021 0.9735553 0.8981448
+ 2009   SVM Fold-screened predictors 853  6 26 136 1021 0.9686582 0.8764184
+       MCC Precision    Recall Specificity        F1
+ 0.8151858 0.8791946 0.8086420   0.9790454 0.8424437
+ 0.7756654 0.8136646 0.8086420   0.9650757 0.8111455
+ 0.7636446 0.8472222 0.7530864   0.9743888 0.7973856
+ 0.8057203 0.8881119 0.7839506   0.9813737 0.8327869
+ 0.8741052 0.9050633 0.8827160   0.9825378 0.8937500
+ 0.8499733 0.8711656 0.8765432   0.9755530 0.8738462
+ 0.8989191 0.9470199 0.8827160   0.9906868 0.9137380
+ 0.8790445 0.9577465 0.8395062   0.9930151 0.8947368
+ year model delta_screened_minus_full      CI_low      CI_high
+ 2005    RF               -0.03952037 -0.08569221 -0.009469543
+ 2005   SVM                0.04207576 -0.04841952  0.123445876
+ 2009    RF               -0.02413195 -0.06082743  0.003961329
+ 2009   SVM               -0.01987467 -0.05224719  0.024465433

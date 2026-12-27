@@ -1,0 +1,13 @@
+randomForest 4.7-1.1
+Type rfNews() to see new features/changes/bug fixes.
+Screened spatial comparison: 2005, outer fold 1/5
+Screened spatial comparison: 2005, outer fold 2/5
+Screened spatial comparison: 2005, outer fold 3/5
+Screened spatial comparison: 2005, outer fold 4/5
+Screened spatial comparison: 2005, outer fold 5/5
+Screened spatial comparison: 2009, outer fold 1/5
+Screened spatial comparison: 2009, outer fold 2/5
+Screened spatial comparison: 2009, outer fold 3/5
+Screened spatial comparison: 2009, outer fold 4/5
+Screened spatial comparison: 2009, outer fold 5/5
+Completed screening sensitivity and verified binary RF importance.
